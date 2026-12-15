@@ -4,7 +4,7 @@
 
 **Apps for every robot.**
 
-[![Discord](https://img.shields.io/badge/Discord-join%20the%20community-2f4fe0?logo=discord&logoColor=white)](https://discord.com/invite/PXAGdFUgk)
+[![Discord](https://img.shields.io/badge/Discord-join%20the%20community-2f4fe0?logo=discord&logoColor=white)](https://discord.gg/gdweTydkxg)
 [![X](https://img.shields.io/badge/X-%40convexrobotics-2f4fe0?logo=x&logoColor=white)](https://x.com/convexrobotics)
 
 </div>
@@ -16,6 +16,6 @@
 
 ## Community
 
-- **[Discord](https://discord.com/invite/PXAGdFUgk)**: ask questions, share what you build, get help with your robot.
+- **[Discord](https://discord.gg/gdweTydkxg)**: ask questions, share what you build, get help with your robot.
 - **[X](https://x.com/convexrobotics)**: news and releases.
 - **Email**: contact@convexrobotics.ai
